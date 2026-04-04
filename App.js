@@ -17,11 +17,24 @@ export default function App() {
         <Provider store={store}>
             <NavigationContainer>
 
-                <Stack.Navigator>
+                <Stack.Navigator
+                    screenOptions={{
+                        headerStyle: {
+                            backgroundColor: '#121214',
+                            borderBottomWidth: 0,
+                            elevation: 0,
+                            shadowOpacity: 0
+                        },
+                        headerTintColor: '#fff',
+                        headerTitleStyle: {
+                            fontWeight: 'bold',
+                        }
+                    }}
+                >
 
-                    <Stack.Screen name="Login" component={Login} options={{ title: "Login" }} />
-                    <Stack.Screen name="Cadastro" component={Cadastro} />
-                    <Stack.Screen name="Home" component={Home} />
+                    <Stack.Screen name="Login" component={Login} options={{ title: "Área de Login" }} />
+                    <Stack.Screen name="Cadastro" component={Cadastro} options={{ title: "Área de Cadastro" }} />
+                    <Stack.Screen name="Home" component={Home} options={{ title: "Dashboard" }} />
 
                 </Stack.Navigator>
 

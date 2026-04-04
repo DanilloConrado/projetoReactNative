@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     background: {
         flex: 1,
         justifyContent: "center",
-        backgroundColor: "#1e1e1e"
+        backgroundColor: "#121214"
     },
 
     container: {

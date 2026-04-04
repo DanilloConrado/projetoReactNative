@@ -77,7 +77,7 @@ const styles = StyleSheet.create({
     background: {
         flex: 1,
         justifyContent: "center",
-        backgroundColor: "#1e1e1e" // Fundo escuro já que tiramos a imagem
+        backgroundColor: "#121214" // Fundo escuro já que tiramos a imagem
     },
 
     container: {
